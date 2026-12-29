@@ -83,3 +83,35 @@ Part-time ho to double samjho. Jhootay waaday nahi.
   (19-Responsive-Design.md), MVP ke andar, baad mein nahi
 - App: SparkPlayer, package com.sparkplayer.app
   minSdk 26, targetSdk 35
+
+## v4 mein MVP bara hua (VLC parity, final)
+Wajah: v3 se AI Studio ne sirf "Open Video File" wala bare
+player banaya. Hasan ko VLC jaisi mukammal app chahiye.
+Ab MVP mein ye sab lazmi hai (tafseel 20, 21, 22 wali files):
+- Media library: internal storage auto-scan, Video tab
+  thumbnails ke saath, search, sort, grid/list toggle
+- Browse tab: folders, SD card, breadcrumb
+- Resume position + playback history/recent
+- Media permission flow (READ_MEDIA_VIDEO), SAF picker fallback
+  (v3 ka SAF-only faisla v4 mein khatam)
+- Player: play/pause/seek, speed 0.5x-2.0x, aspect ratio modes,
+  orientation lock, jump to time, repeat, playlist mode
+- Gestures: brightness/volume swipe, horizontal seek,
+  double-tap seek aur play/pause
+- Background audio, lock screen/notification controls
+  (MediaSession), headset controls, pause on unplug
+- Subtitles: embedded + external SRT, auto-load, size/color/
+  background/bold/outline/position/delay/encoding
+- Multi audio tracks, dark/light theme, settings screens,
+  privacy (history clear), Open Source Licenses
+- Open from other apps, responsive har device/tablet
+
+### Anti-Bare-Player Rule
+Sirf Open File button wali app FAILURE hai. App khulte hi
+Video library dikhegi. 20-VLC-Feature-Inventory.md ke tamam
+[MVP] checkbox (58) tick hue baghair v1 mukammal nahi.
+
+### v2 mein gaya (MVP se bahar, lekin tay)
+Audio library, playlists, equalizer, PiP, sleep timer,
+A-B repeat, lock controls, subtitle download, Chromecast,
+USB OTG, network stream URL, shuffle, pinch zoom.

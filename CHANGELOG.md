@@ -1,5 +1,31 @@
 # CHANGELOG
 
+## v4 (2026-12-29) - VLC feature parity, library pehle
+Kya badla v3 se aur kyun:
+- Wajah: v3 ko Google AI Studio mein import karne par sirf
+  "Open Video File" wala bare player bana, na internal storage
+  manager, na library, na VLC features. Hasan ko VLC jaisi
+  mukammal app chahiye, chhota se chhota feature समेत.
+- Nayi 20-VLC-Feature-Inventory.md: VLC Android ke 134 features
+  research se, tiered 58 MVP / 33 v2 / 40 Later / 3 Skip,
+  checkbox style. Legal hadd saath: naam/logo/code copy nahi,
+  features apne code se.
+- Nayi 21-Media-Library-and-Storage.md: MediaStore scan, Video
+  tab thumbnails, Browse tab folders/SD card, search, sort,
+  resume/history, READ_MEDIA_VIDEO permission flow, SAF fallback.
+- 15-MVP-Scope bara hua: library + browse + resume/history +
+  poora player controls/gestures/aspect/speed/background audio/
+  lock-screen controls + subtitle system ab MVP hai.
+  Anti-Bare-Player Rule: sirf Open File wali app failure hai.
+  v3 ka SAF-only/no-permission faisla khatam.
+- 14-Roadmap research build order par: library, player core,
+  subtitles, audio/themes/settings, phir v2, phir later.
+- Nayi 22-AI-Builder-Instructions.md: AI builder stages mein
+  banaye, har stage ke baad inventory checkbox report de,
+  bare player par kabhi na ruke, har screen verify kare.
+- Baqi v3 faislay barqarar: SparkPlayer, com.sparkplayer.app,
+  Media3 pehle, responsive, speed, subtitle delay/encoding.
+
 ## v3 (2026-12-29) - Faislay tay, responsive lazmi
 Kya badla v2 (improved) se aur kyun:
 - App ka naam tay: SparkPlayer, package

@@ -1,16 +1,17 @@
-# PlayerKit v3 - SparkPlayer
+# PlayerKit v4 - SparkPlayer
 
-Version: v3 (2026-12-29)
+Version: v4 (2026-12-29)
 App: SparkPlayer, package com.sparkplayer.app
 
-VLC se zyada advanced features wala Android media player.
-Pehle chhota MVP, phir ahista ahista bara plan.
+VLC jaisi mukammal feature parity wala Android media player,
+subtitle mein VLC se aage. Library pehle, bare player kabhi nahi.
 
 ## Kahan se shuru karein
-1. 00-Overview.md - poora plan aur MVP
-2. 15-MVP-Scope.md - version 1 mein kya hoga, kya nahi
-3. 16-Architecture-Decisions.md - engine ka faisla
-4. 14-Roadmap.md - week by week rasta
+1. 22-AI-Builder-Instructions.md - AI builder ke stages
+2. 20-VLC-Feature-Inventory.md - 134 features, checkbox list
+3. 21-Media-Library-and-Storage.md - library/storage spec
+4. 15-MVP-Scope.md - version 1 mein kya hoga, kya nahi
+5. 00-Overview.md - poora plan
 
 ## Files ka Index
 - 00-Overview.md          -> Project ka poora plan + MVP
@@ -33,4 +34,7 @@ Pehle chhota MVP, phir ahista ahista bara plan.
 - 17-Licensing-and-Store.md    -> FFmpeg license, Play Store
 - 18-Risks-and-Open-Questions.md -> Risks, Hasan ke faislay
 - 19-Responsive-Design.md -> Har device/tablet par perfect layout
+- 20-VLC-Feature-Inventory.md -> 134 VLC features, tiered checklist
+- 21-Media-Library-and-Storage.md -> Internal storage manager spec
+- 22-AI-Builder-Instructions.md -> AI builder ke stages + report rule
 - CHANGELOG.md            -> Har version mein kya badla

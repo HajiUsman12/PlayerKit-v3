@@ -61,3 +61,23 @@ Note: Ye aakhir mein nahi, har phase ke saath chalega.
   (19-Responsive-Design.md)
 - Release direct APK + Play Store dono ke liye ready,
   minSdk 26, targetSdk 35
+
+## v4 Roadmap (VLC research build order, final)
+Stage tartib 22-AI-Builder-Instructions.md wali hai:
+1. Library pehle: storage scan, Video tab (thumbnails,
+   search, sort, grid/list), Browse tab (folders, SD card),
+   resume/history. Yehi bare player mein ghayab tha.
+2. Player core: controls, speed, aspect, orientation,
+   jump to time, repeat, gestures, lock screen controls,
+   background audio.
+3. Subtitles: embedded + external, auto-load, poori
+   customization (size/color/background/bold/outline/
+   position/delay/encoding), multi audio tracks.
+4. Audio + polish: headset behavior, themes, settings,
+   about/licenses, tablet + low-RAM check. MVP release.
+5. v2: Audio library, playlists, equalizer, PiP, sleep
+   timer, A-B repeat, lock controls, subtitle download,
+   Chromecast, USB OTG, network stream URL.
+6. Later: SMB/NFS/FTP/SFTP/WebDAV/UPnP, Remote Access,
+   Android TV, 360/HDR, filters, passthrough.
+Har stage ke baad 20 wali inventory ke checkbox tick karo.

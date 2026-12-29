@@ -53,3 +53,8 @@ Hamara: Smart playlists, better search, cleaner UI.
 - File selection sirf SAF File Picker se,
   device video list/MediaStore browser v1 mein nahi,
   is liye koi storage permission nahi chahiye
+
+## v4 Final Faisla (v3 wala note khatam)
+- Media library ab MVP ke andar hai, sirf Recent files nahi.
+- Poori spec: 21-Media-Library-and-Storage.md
+- Permission READ_MEDIA_VIDEO, SAF picker sirf fallback hai.
